@@ -1,0 +1,53 @@
+# ---------------------------------------------------------------------------
+# Symbol Magician - repository ignore rules
+# ---------------------------------------------------------------------------
+
+# Operating system / editor metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# .NET / C# build output and IDE state
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.suo
+*.userprefs
+*.nupkg
+
+# Godot editor cache and imported/generated data
+.godot/
+.godot-user/
+/android/
+
+# Local NuGet / .NET home caches used by the Godot toolchain
+.nuget/
+.dotnet-home/
+
+# Logs, crash dumps and temporary files
+*.log
+*.dmp
+*.tmp
+
+# Local export/build output
+build/
+builds/
+export/
+dist/

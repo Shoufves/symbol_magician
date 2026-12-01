@@ -1,0 +1,15 @@
+<Project Sdk="Godot.NET.Sdk/4.7.2">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <EnableDynamicLoading>true</EnableDynamicLoading>
+    <Nullable>enable</Nullable>
+    <AssemblyName>SymbolMagician</AssemblyName>
+    <RootNamespace>SymbolMagician</RootNamespace>
+    <RollForward>LatestMajor</RollForward>
+    <NuGetAudit>false</NuGetAudit>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- dev-only simulation tool, not part of the game assembly -->
+    <Compile Remove="tools/**/*.cs" />
+  </ItemGroup>
+</Project>

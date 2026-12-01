@@ -1,0 +1,106 @@
+{
+ "rules": "简易3人(hp=20,R10,h=10,d=4)",
+ "seat": [
+  {
+   "n": 3,
+   "seat_win_rate": {
+    "0": 0.304,
+    "1": 0.396,
+    "2": 0.296
+   },
+   "seat_win_spread": 0.1,
+   "no_winner_rate": 0.004,
+   "score_spread_mean": 5.37,
+   "school_entropy": 1.586,
+   "school_usage": {
+    "env": 1362,
+    "flame": 1934,
+    "freeze": 1106,
+    "heal": 1307,
+    "destroy": 1113
+   }
+  },
+  {
+   "n": 4,
+   "seat_win_rate": {
+    "0": 0.236,
+    "1": 0.228,
+    "2": 0.248,
+    "3": 0.288
+   },
+   "seat_win_spread": 0.06,
+   "no_winner_rate": 0.0,
+   "score_spread_mean": 4.82,
+   "school_entropy": 1.574,
+   "school_usage": {
+    "flame": 2782,
+    "destroy": 1528,
+    "env": 1851,
+    "heal": 1484,
+    "freeze": 1434
+   }
+  },
+  {
+   "n": 5,
+   "seat_win_rate": {
+    "0": 0.164,
+    "1": 0.208,
+    "2": 0.264,
+    "3": 0.212,
+    "4": 0.152
+   },
+   "seat_win_spread": 0.112,
+   "no_winner_rate": 0.0,
+   "score_spread_mean": 5.11,
+   "school_entropy": 1.56,
+   "school_usage": {
+    "flame": 3706,
+    "destroy": 1952,
+    "freeze": 1798,
+    "env": 2302,
+    "heal": 1609
+   }
+  }
+ ],
+ "depth": [
+  {
+   "n": 3,
+   "smart_win": 0.547,
+   "baseline": 0.333,
+   "lift": 1.64,
+   "smart_survive": 1.0,
+   "seat_avg": {
+    "0": 0.319,
+    "1": 0.321,
+    "2": 0.359
+   }
+  },
+  {
+   "n": 4,
+   "smart_win": 0.579,
+   "baseline": 0.25,
+   "lift": 2.316,
+   "smart_survive": 1.0,
+   "seat_avg": {
+    "0": 0.239,
+    "1": 0.233,
+    "2": 0.26,
+    "3": 0.268
+   }
+  },
+  {
+   "n": 5,
+   "smart_win": 0.58,
+   "baseline": 0.2,
+   "lift": 2.9,
+   "smart_survive": 1.0,
+   "seat_avg": {
+    "0": 0.208,
+    "1": 0.207,
+    "2": 0.196,
+    "3": 0.204,
+    "4": 0.185
+   }
+  }
+ ]
+}

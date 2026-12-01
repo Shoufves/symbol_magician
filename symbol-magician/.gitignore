@@ -1,0 +1,11 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Local tool caches
+.nuget/
+.dotnet-home/
+.godot-user/
+tools/SimTest/bin/
+tools/SimTest/obj/
+*.user

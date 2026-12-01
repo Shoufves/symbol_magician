@@ -1,0 +1,35 @@
+[
+ {
+  "tag": "v0 n=3",
+  "ruleset": "v0原版(casts/turn=1,chars=False)",
+  "n": 3,
+  "smart_win_rate": 0.418,
+  "baseline_1_over_n": 0.333,
+  "lift": 1.253,
+  "smart_survive_rate": 0.418,
+  "turns_mean": 14.18,
+  "seat_win_rate_avg": {
+   "0": 0.273,
+   "1": 0.318,
+   "2": 0.36
+  }
+ },
+ {
+  "tag": "v0 n=6",
+  "ruleset": "v0原版(casts/turn=1,chars=False)",
+  "n": 6,
+  "smart_win_rate": 0.183,
+  "baseline_1_over_n": 0.167,
+  "lift": 1.1,
+  "smart_survive_rate": 0.183,
+  "turns_mean": 26.66,
+  "seat_win_rate_avg": {
+   "0": 0.12,
+   "1": 0.133,
+   "2": 0.157,
+   "3": 0.166,
+   "4": 0.15,
+   "5": 0.172
+  }
+ }
+]

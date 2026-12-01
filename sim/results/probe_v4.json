@@ -1,0 +1,83 @@
+{
+ "rules": "v3(h=10,d=4,hp=22,R12,deck=87,afp=2)",
+ "seat": [
+  {
+   "n": 3,
+   "seat_win_rate": {
+    "0": 0.38,
+    "1": 0.28,
+    "2": 0.34
+   },
+   "seat_win_spread": 0.1,
+   "no_winner_rate": 0.0,
+   "score_spread_mean": 14.59,
+   "school_entropy": 2.156,
+   "school_usage": {
+    "destroy": 643,
+    "flame": 989,
+    "amp": 545,
+    "space": 463,
+    "matter": 857,
+    "heal": 484,
+    "abstract": 434,
+    "env": 467,
+    "freeze": 693
+   }
+  },
+  {
+   "n": 6,
+   "seat_win_rate": {
+    "0": 0.165,
+    "1": 0.22,
+    "2": 0.14,
+    "3": 0.155,
+    "4": 0.165,
+    "5": 0.155
+   },
+   "seat_win_spread": 0.08,
+   "no_winner_rate": 0.0,
+   "score_spread_mean": 16.93,
+   "school_entropy": 2.146,
+   "school_usage": {
+    "space": 928,
+    "destroy": 964,
+    "flame": 2159,
+    "freeze": 1215,
+    "amp": 1137,
+    "matter": 1768,
+    "abstract": 991,
+    "env": 965,
+    "heal": 915
+   }
+  }
+ ],
+ "depth": [
+  {
+   "n": 3,
+   "smart_win": 0.638,
+   "baseline": 0.333,
+   "lift": 1.915,
+   "smart_survive": 1.0,
+   "seat_avg": {
+    "0": 0.343,
+    "1": 0.31,
+    "2": 0.347
+   }
+  },
+  {
+   "n": 6,
+   "smart_win": 0.434,
+   "baseline": 0.167,
+   "lift": 2.605,
+   "smart_survive": 1.0,
+   "seat_avg": {
+    "0": 0.155,
+    "1": 0.156,
+    "2": 0.167,
+    "3": 0.166,
+    "4": 0.173,
+    "5": 0.182
+   }
+  }
+ ]
+}
